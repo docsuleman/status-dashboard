@@ -49,72 +49,46 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --background: oklch(0.1 0.01 260);
+  --foreground: oklch(0.92 0.01 250);
+  --card: oklch(0.14 0.012 260);
+  --card-foreground: oklch(0.92 0.01 250);
+  --popover: oklch(0.14 0.012 260);
+  --popover-foreground: oklch(0.92 0.01 250);
+  --primary: oklch(0.75 0.18 165);
+  --primary-foreground: oklch(0.12 0.02 165);
+  --secondary: oklch(0.18 0.015 260);
+  --secondary-foreground: oklch(0.8 0.01 250);
+  --muted: oklch(0.18 0.012 260);
+  --muted-foreground: oklch(0.55 0.02 250);
+  --accent: oklch(0.2 0.02 260);
+  --accent-foreground: oklch(0.9 0.01 250);
+  --destructive: oklch(0.65 0.22 25);
+  --border: oklch(0.25 0.02 260);
+  --input: oklch(0.22 0.015 260);
+  --ring: oklch(0.75 0.18 165);
+  --chart-1: oklch(0.75 0.18 165);
+  --chart-2: oklch(0.7 0.15 50);
+  --chart-3: oklch(0.65 0.2 280);
+  --chart-4: oklch(0.6 0.18 330);
+  --chart-5: oklch(0.7 0.12 200);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
+  --sidebar: oklch(0.12 0.012 260);
+  --sidebar-foreground: oklch(0.92 0.01 250);
+  --sidebar-primary: oklch(0.75 0.18 165);
+  --sidebar-primary-foreground: oklch(0.12 0.02 165);
+  --sidebar-accent: oklch(0.18 0.015 260);
+  --sidebar-accent-foreground: oklch(0.9 0.01 250);
+  --sidebar-border: oklch(0.25 0.02 260);
+  --sidebar-ring: oklch(0.75 0.18 165);
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* Custom status colors */
+  --status-up: oklch(0.75 0.18 165);
+  --status-down: oklch(0.65 0.22 25);
+  --status-warn: oklch(0.78 0.16 80);
+  --status-up-glow: oklch(0.75 0.18 165 / 0.4);
+  --status-down-glow: oklch(0.65 0.22 25 / 0.4);
+  --status-warn-glow: oklch(0.78 0.16 80 / 0.4);
 }
 
 @layer base {
@@ -127,4 +101,122 @@
   html {
     @apply font-sans;
   }
+}
+
+/* Noise texture overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+/* Scanline effect */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    oklch(0 0 0 / 0.015) 2px,
+    oklch(0 0 0 / 0.015) 4px
+  );
+}
+
+/* Pulsing dot animations */
+@keyframes pulse-up {
+  0%, 100% { box-shadow: 0 0 0 0 var(--status-up-glow); }
+  50% { box-shadow: 0 0 0 6px oklch(0.75 0.18 165 / 0); }
+}
+
+@keyframes pulse-down {
+  0%, 100% { box-shadow: 0 0 0 0 var(--status-down-glow); }
+  50% { box-shadow: 0 0 0 6px oklch(0.65 0.22 25 / 0); }
+}
+
+.pulse-up {
+  animation: pulse-up 2s ease-in-out infinite;
+}
+
+.pulse-down {
+  animation: pulse-down 1.2s ease-in-out infinite;
+}
+
+/* Staggered fade-in */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
+}
+
+/* Ambient glow on cards */
+@keyframes ambient-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* Grid pattern background */
+.grid-bg {
+  background-image:
+    linear-gradient(oklch(0.25 0.02 260 / 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(0.25 0.02 260 / 0.3) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Response time bar */
+@keyframes bar-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.bar-fill {
+  animation: bar-fill 0.8s ease-out both;
+  transform-origin: left;
+}
+
+/* Glowing border on hover */
+.glow-card {
+  position: relative;
+}
+
+.glow-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    oklch(0.75 0.18 165 / 0.15),
+    transparent 40%,
+    transparent 60%,
+    oklch(0.75 0.18 165 / 0.08)
+  );
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glow-card:hover::before {
+  opacity: 1;
 }
